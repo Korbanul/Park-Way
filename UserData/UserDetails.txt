@@ -1,0 +1,46 @@
+ FirstName:Gazi
+LastName:islam
+username:shanto
+password:123456
+Birthdate:3-4-2002
+Address:kotalipara
+
+FirstName:Gazi
+LastName:Korbanul
+username:Gazi Korbanul islam
+password:1234567
+Birthdate:4-1-1950
+Address:ko
+
+
+
+
+FirstName:Good
+LastName:Boy
+username:t
+password:1
+Birthdate:1-1-2002
+Address:Gopalgonj
+
+FirstName:Ahnaf
+LastName:Tahmid
+username:Tahmid
+password:123
+Birthdate:11-11-2002
+Address:Rajbari
+
+FirstName:Cm Taj
+LastName:topu
+username:cm taj
+password:0000
+Birthdate:9-5-2001
+Address:khulna
+
+
+FirstName:arif
+LastName:ass
+username:arif
+password:123
+Birthdate:1-1-1950
+Address:qqq
+
